@@ -31,9 +31,10 @@ esptool --chip esp32s3 merge-bin -o merged.bin --flash-mode qio --flash-freq 80m
 
 ## Build provenance
 
-Built from [T0x0pl4sm4/SquachWatch-CYD @ `freenove-s3-40`](https://github.com/T0x0pl4sm4/SquachWatch-CYD/tree/freenove-s3-40),
-commit `8e579c8` (`pio run -e freenove-s3-40`). Upstream project:
-[skizzophrenic/SquachWatch-CYD](https://github.com/skizzophrenic/SquachWatch-CYD).
+Built from [castdragon-hub/SquachWatch-CYD @ `e58120a`](https://github.com/castdragon-hub/SquachWatch-CYD/tree/e58120a)
+(`pio run -e freenove-s3-40`): upstream **v1.50.0** plus local screen/touch tuning
+(`frame_push`, `cap_touch`, `ui_clear`, `status_light`) for the FNK0104S panel.
+Upstream project: [skizzophrenic/SquachWatch-CYD](https://github.com/skizzophrenic/SquachWatch-CYD).
 
 ## License
 
