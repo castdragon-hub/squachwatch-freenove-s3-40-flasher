@@ -1,6 +1,6 @@
 {
   "name": "SquachWatch-CYD — Freenove ESP32-S3 4.0\" (FNK0104S)",
-  "version": "v1.50.0 (e58120a)",
+  "version": "8e579c8",
   "funding_url": "https://talkingsasquach.com",
   "new_install_prompt_erase": true,
   "builds": [
