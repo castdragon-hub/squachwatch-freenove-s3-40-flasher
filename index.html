@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>SquachWatch Flasher — Freenove ESP32-S3 4.0" (FNK0104S)</title>
+  <style>
+    :root { color-scheme: dark; }
+    body {
+      margin: 0; min-height: 100vh; display: flex; align-items: center;
+      justify-content: center; background: #0d1117; color: #e6edf3;
+      font: 16px/1.55 system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+      padding: 24px;
+    }
+    main { max-width: 620px; width: 100%; }
+    h1 { font-size: 1.5rem; margin: 0 0 .25rem; }
+    .sub { color: #9da7b3; margin: 0 0 1.5rem; }
+    .card { background: #161b22; border: 1px solid #30363d; border-radius: 12px; padding: 20px 22px; }
+    .warn {
+      border: 1px solid #9e6a03; background: #2d2200; color: #f2cc60;
+      border-radius: 10px; padding: 14px 16px; margin: 0 0 18px; font-size: .95rem;
+    }
+    .warn strong { color: #ffdf5d; }
+    code { background: #0d1117; border: 1px solid #30363d; border-radius: 5px; padding: 1px 6px; }
+    esp-web-install-button { display: block; margin: 8px 0 4px; }
+    .btn-fallback { color: #9da7b3; font-size: .9rem; margin-top: 10px; }
+    .meta { color: #7d8691; font-size: .85rem; margin-top: 20px; border-top: 1px solid #21262d; padding-top: 14px; }
+    a { color: #58a6ff; }
+    ul { margin: .4rem 0 0; padding-left: 1.2rem; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>SquachWatch Flasher</h1>
+    <p class="sub">Freenove ESP32-S3 Display <strong>4.0&quot;</strong> &mdash; model <strong>FNK0104S</strong></p>
+
+    <div class="card">
+      <div class="warn">
+        <strong>This build is ONLY for the Freenove ESP32-S3 4.0&quot; (FNK0104S).</strong>
+        The flasher can confirm your device is an ESP32-S3, but it <em>cannot</em> tell
+        this board apart from any other ESP32-S3. Flashing it to a different board will
+        boot to a blank or garbled screen (it is not bricked &mdash; just reflash the
+        correct firmware). Check for <code>FNK0104S</code> on the board before you flash.
+      </div>
+
+      <p>Plug the board in over USB, click <strong>Install</strong>, and pick the serial port.
+         A clean install erases the flash first.</p>
+
+      <esp-web-install-button manifest="./manifest-freenove-s3-40.json">
+        <button slot="activate">Install SquachWatch</button>
+        <span slot="unsupported">Your browser can&#39;t flash over USB &mdash; use desktop Chrome or Edge.</span>
+        <span slot="not-allowed">Serial access was blocked &mdash; allow it and reload.</span>
+      </esp-web-install-button>
+
+      <p class="btn-fallback">
+        Prefer to flash manually? Download
+        <a href="./freenove-s3-40-firmware.bin">the firmware bin</a> and the other parts,
+        or build a single merged image and write it at <code>0x0</code>.
+      </p>
+    </div>
+
+    <p class="meta">
+      Firmware: SquachWatch-CYD, <code>freenove-s3-40</code> target, commit <code>8e579c8</code>.<br />
+      SquachWatch is licensed <strong>GPL-3.0</strong>. Source:
+      <a href="https://github.com/T0x0pl4sm4/SquachWatch-CYD/tree/freenove-s3-40">T0x0pl4sm4/SquachWatch-CYD (freenove-s3-40)</a>,
+      upstream <a href="https://github.com/skizzophrenic/SquachWatch-CYD">skizzophrenic/SquachWatch-CYD</a>.
+      This flasher only redistributes a build; it is not affiliated with the project authors.
+    </p>
+  </main>
+
+  <script type="module" src="https://unpkg.com/esp-web-tools@10/dist/web/install-button.js?module"></script>
+</body>
+</html>
